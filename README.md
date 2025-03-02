@@ -30,7 +30,6 @@ We embarked at Gravesend on the 9th of June, 1764, in the Anglicana, a ship carr
 ## Installation 
 Programming language: Python  
 Required packages:    
-# Install necessary libraries in Colab
 `!pip install openai -U`
 `!pip install python-docx pypandoc`
 `!apt-get install pandoc`
