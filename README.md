@@ -36,5 +36,5 @@ Required packages:
 `!sudo apt-get install -y pciutils`
 `!curl -fsSL https://ollama.com/install.sh | sh # download ollama api`
 ## Author and acknowledgment 
-Tarjia Alam Nisha. Thanks to Dr. Joerg Wettlaufer and Dr. Franziska Pannach for supervising this project.
+Tarjia Alam Nisha. Thanks to Dr. Joerg Wettlaufer and Dr. Franziska Pannach for supervising the master's Thesis.
 
